@@ -1,0 +1,31 @@
+Windows IP Configuration
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   DHCP Enabled. . . . . . . . . . . : Yes
+
+Ethernet adapter vEthernet (Default Switch):
+
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   DHCP Enabled. . . . . . . . . . . : No
+   IPv4 Address. . . . . . . . . . . : 198.51.100.1(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Description . . . . . . . . . . . : Example Wi-Fi adapter
+   DHCP Enabled. . . . . . . . . . . : Yes
+   IPv6 Address. . . . . . . . . . . : 2001:db8::25(Preferred)
+   Link-local IPv6 Address . . . . . : fe80::25%8(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.0.2.50(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Tuesday, December 2, 2026 9:00:00 AM
+   Lease Expires . . . . . . . . . . : Wednesday, December 3, 2026 9:00:00 AM
+   Default Gateway . . . . . . . . . : fe80::1%8
+                                       192.0.2.1
+   DHCP Server . . . . . . . . . . . : 192.0.2.1
+   DNS Servers . . . . . . . . . . . : fe80::1%8
+                                       192.0.2.1
+                                       192.0.2.2
